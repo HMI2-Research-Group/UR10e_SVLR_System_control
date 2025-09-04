@@ -12,6 +12,7 @@ User interface is through the main PC.
 * In a new tab of the terminal, run the _remote_send_sim.py_ file via `python remote_send_sim.py`.
 * This will connect the remote server code and the main PC code. The remote server will ask for user input, in which you can ask the robot to perform a task.
 * After the user input, the system should handle the rest.
+  
 ## Three System components
 * **Main PC:** _urscripts_ files is found on the main PC. Our main communication hub. Captures input from vision, forwards image data, receives perception results, translates results into actional commands, sends commands, and ensures timing and sequence.
 * **Remote Server:** _remoteserver_ is found on the remote server. SVLR VLM-LLM pipeline exists on remote server. Utilize SSH protocol and network sockets to communicate between Remote Server and Main PC.
